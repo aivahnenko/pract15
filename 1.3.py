@@ -1,0 +1,23 @@
+line = input('Введите строку из 25 символов 0, 1, л, м, ф, з, н ')
+line_list = list(line)
+if len(line_list) == 25:
+    line1 = line_list[:5]
+    line2 = line_list[5:10]
+    line3 = line_list[10:15]
+    line4 = line_list[15:20]
+    line5 = line_list[20:25]
+    print(*line1)
+    print(*line2)
+    print(*line3)
+    print(*line4)
+    print(*line5)
+else:
+    print(f'Ошибка: введено {len(line_list)} символов, а нужно 25')
+for i in range(5):
+     for j in range(5):
+            if line_list[i*5 + j] == 'н':
+                print(f'Начальная точка найдена: строка {i}, столбец {j}')
+for i in range(5):
+     for j in range(5):
+            if line_list[i*5 + j] == 'ф':
+                print(f'Начальная точка найдена: строка {i}, столбец {j}')
